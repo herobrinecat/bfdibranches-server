@@ -39,7 +39,7 @@ BFDI: Branches usually have the server set to "branchesbfdi.nfshost.com" for ver
 
 (**Make sure to always sign out after switching servers as the way of storing your info is not the same!**)
 ### Hex Editor
-**(Easiest, but you can mess up)**
+**(Easiest, but you can mess up, patched unintentionally in 0.3.9 due to engine update, use "Decompiling the game" instead if you're using that version and above)**
 
 First, open up your favorite hex editor, for example, we will be using HxD.
 
